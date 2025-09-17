@@ -5,53 +5,53 @@ const Testimonials = () => {
   const testimonials = [
     {
       text: "Their team carefully analyzes our requirements to deliver solutions that perfectly align with our business goals. They truly understand our objectives and provide invaluable support.",
-      author: "Aaron Taylor",
-      position: "CEO, TechVision"
+      author: "Utpal Saikia",
+      position: "CEO, Cura Tech Engineering"
     },
     {
       text: "We've been consistently impressed with their system solutions and attention to detail. Their expertise in delivering solutions is exceptional throughout the project.",
-      author: "Sarah L.",
-      position: "CTO, Innovate Inc"
+      author: "Priyakshi Devi",
+      position: "Founder, Focus App"
     },
     {
       text: "The team has an exceptional level of technical expertise and professionalism. They've demonstrated their dedication to delivering quality solutions.",
-      author: "Michael Raj",
-      position: "Director, FutureTech"
+      author: "Rishav Barman",
+      position: "Director, Saarthi"
     },
     {
       text: "Clear Solutions has transformed our business operations with their innovative approach. Their commitment to excellence is truly remarkable.",
-      author: "John Smith",
-      position: "CEO, DataFlow"
+      author: "Madhumita Das",
+      position: "Project Coordinator, UNESCO"
     },
     {
       text: "The level of support and expertise we received was outstanding. They went above and beyond to ensure our project's success.",
-      author: "Emma Lewis",
-      position: "CTO, CloudTech"
+      author: "Dr. Partha Borah",
+      position: "Managing Director, Alex Healthcare Services"
     },
     {
       text: "Exceptional service and technical prowess. They delivered exactly what we needed, on time and within budget.",
-      author: "Alex Smith",
-      position: "Director, WebSolutions"
+      author: "Abhilasha Phukan",
+      position: "Project Manager, Cura Tech Engineering"
     },
     {
       text: "Their attention to detail and commitment to quality is unmatched. A truly reliable technology partner.",
-      author: "David Chen",
-      position: "CTO, InnovateTech"
+      author: "Sanket Sharma",
+      position: "Lead Developer, Focus App"
     },
     {
       text: "Outstanding work on our mobile application. The team's expertise and dedication made all the difference.",
-      author: "Lisa Wang",
-      position: "Product Manager, MobileFirst"
+      author: "Sanghamitra Kalita",
+      position: "Program Head, Saarthi"
     },
     {
       text: "They provided excellent solutions for our complex database needs. Highly recommended for any tech project.",
-      author: "Robert Johnson",
-      position: "Director, DataSys"
+      author: "Zubeen Deka",
+      position: "Consultant, UNESCO"
     },
     {
       text: "The team's innovative approach to problem-solving helped us achieve our goals faster than expected.",
-      author: "Maria Garcia",
-      position: "CEO, TechStart"
+      author: "Dr. Kasturi Goswami",
+      position: "Head of Operations, Alex Healthcare Services"
     }
   ];
 
